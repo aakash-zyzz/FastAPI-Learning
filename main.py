@@ -49,5 +49,4 @@ def get_post(id : int, response : Response):
 
 @app.delete("/posts/{id}")
 def delete_post():
-    index= find_index_post(id)
-    
+    index=find
